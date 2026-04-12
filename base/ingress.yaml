@@ -4,8 +4,10 @@ metadata:
   name: ecommerce-ingress
   namespace: ecommerce-app
 spec:
+  ingressClassName: nginx
   rules:
-    - http:
+    - host: ecommerce.local
+      http:
         paths:
           - path: /
             pathType: Prefix
